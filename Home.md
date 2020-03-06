@@ -11,5 +11,5 @@ This is a simple Markdown-based Wiki page where I store and organize notes.
 
 ### Projects
 
-- [Strava API Fun](https://github.com/michelmake)
+- [Strava API Fun](https://github.com/michelmake/strava-fun)
 
