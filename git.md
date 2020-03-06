@@ -1,7 +1,7 @@
 # Git 
 
-- [A basic intro to submodules](https://longair.net/blog/2010/06/02/git-submodules-explained/)
-
+- [A basic intro to submodules (external link)](https://longair.net/blog/2010/06/02/git-submodules-explained/)
+- [Adding Existing Repo to GitHub](## Adding Existing Repo to GitHub)
 ## Adding Existing Repo to GitHub
 
 This is a handy way of migrating an existing repo from, let's say, GitLab to GitHub. This will maintain the commit history. 
