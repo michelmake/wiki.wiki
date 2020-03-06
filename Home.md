@@ -4,9 +4,9 @@ This is a simple Markdown-based Wiki page where I store and organize notes.
 
 ### Coding Related
 
-- [everything python](https://github.com/michelmake/wiki/blob/master/python-related/main-python.md)
-- [everything vim](https://github.com/michelmake/wiki/blob/master/misc/vim.md)
-- [everything git](https://github.com/michelmake/wiki/blob/master/misc/git.md)
+- [Everything Python](https://github.com/michelmake/wiki/wiki/python)
+- [everything vim](https://github.com/michelmake/wiki/wiki/vim)
+- [everything git](https://github.com/michelmake/wiki/wiki/git)
 
 
 ### Projects
