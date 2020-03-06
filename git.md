@@ -2,7 +2,7 @@
 
 - [A basic intro to submodules](https://longair.net/blog/2010/06/02/git-submodules-explained/)
 
-#### Adding Existing Repo to GitHub
+## Adding Existing Repo to GitHub
 
 This is a handy way of migrating an existing repo from, let's say, GitLab to GitHub. This will maintain the commit history. 
 
@@ -21,9 +21,7 @@ git push --merge github
 ```
 
  4. If you would like to keep both repositories completely separate, you might want to remove the GitHub remote from the original repository and clone it again freshly from GitHub. For this you first need to remove the github remote from the original repo:
-
 ```
 git remote remove github
 ```
-
-Cloning the new repo from GitHub, I hope, doesn't need an explanation.
+ Cloning the new repo from GitHub, I hope, doesn't need an explanation.
