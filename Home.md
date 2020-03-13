@@ -5,9 +5,10 @@ This is a simple Markdown-based Wiki page where I store and organize notes.
 ### Coding Related
 
 - [Everything Python](https://github.com/michelmake/wiki/wiki/python)
-- [everything vim](https://github.com/michelmake/wiki/wiki/vim)
-- [everything git](https://github.com/michelmake/wiki/wiki/git)
-- [useful tools](https://github.com/michelmake/wiki/wiki/useful-tools)
+- [Everything Vim](https://github.com/michelmake/wiki/wiki/vim)
+- [Everything Git](https://github.com/michelmake/wiki/wiki/git)
+- [Useful Tools](https://github.com/michelmake/wiki/wiki/useful-tools)
+- [Everything Computer Science](https://github.com/anu0012/awesome-computer-science-opportunities): A maintained repo related to CS opportunities
 
 
 ### Projects
