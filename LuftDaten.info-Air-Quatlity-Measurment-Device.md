@@ -23,7 +23,7 @@
 - [Particle Measurements](http://www.madavi.de/sensor/graph.php?sensor=esp8266-2634858-sds011#l_floating)
 - [Map Location](https://maps.sensor.community/#14/50.7702/6.0205)
 - [json for API (my sensor, figure out how to use)](http://data.sensor.community/airrohr/v1/sensor/2634858/)
-- [json for API (last 5 mins of all devices)][http://api.luftdaten.info/static/v1/data.json]
+- [json for API (last 5 mins of all devices)](http://api.luftdaten.info/static/v1/data.json)
 
 ##### FAQ API
 
