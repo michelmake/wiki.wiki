@@ -22,8 +22,9 @@
 - [Temperature/Humidity](http://www.madavi.de/sensor/graph.php?sensor=esp8266-2634858-dht#l_floating)
 - [Particle Measurements](http://www.madavi.de/sensor/graph.php?sensor=esp8266-2634858-sds011#l_floating)
 - [Map Location](https://maps.sensor.community/#14/50.7702/6.0205)
-- [json for API (my sensor, figure out how to use)](http://data.sensor.community/airrohr/v1/sensor/2634858/)
+- [json for API (my sensor, figure out how to use)](http://data.sensor.community/airrohr/v1/sensor/http://data.sensor.community/airrohr/v1/sensor/29525/)
 - [json for API (last 5 mins of all devices)](http://api.luftdaten.info/static/v1/data.json)
+- [Latest data in bbox](http://data.sensor.community/airrohr/v1/filter/box=50.7767,6.0055,50.7570,6.0479)
 
 ##### FAQ API
 
