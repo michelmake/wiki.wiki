@@ -1,9 +1,12 @@
-### My Data
+### Measurement Data
+
+Below you will find the 24-hour measurements of the sensor (currently still located inside). The plots are taken directly from the [madavi.de](https://www.madavi.de) website. A future goal is to have this directly through the API.
 
 ![image](https://www.madavi.de/sensor/images/sensor-esp8266-2634858-dht-1-day.png)
 ![image](https://www.madavi.de/sensor/images/sensor-esp8266-2634858-dht-25-day.png)
 ![image](https://www.madavi.de/sensor/images/sensor-esp8266-2634858-sds011-1-day.png)
 ![image](https://www.madavi.de/sensor/images/sensor-esp8266-2634858-sds011-25-day.png)
+
 ### Setup Procedure
 
 - For the CH341 V3 unit the MacOS driver can be downloaded here: 
