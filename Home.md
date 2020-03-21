@@ -14,7 +14,7 @@ This is a simple Markdown-based Wiki page where I store and organize notes.
 ### Projects
 
 - [Strava API Fun](https://github.com/michelmake/strava-fun)
-
+- [Air Quality Device](https://github.com/michelmake/wiki/wiki/LuftDaten.info-Air-Quatlity-Measurment-Device)
 ### Misc
 
 - [Sustainability](https://github.com/michelmake/wiki/wiki/sustainability)
