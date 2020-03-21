@@ -13,3 +13,28 @@
 
 
 **Note:** once installed, the device will run for a few minutes continuously. Don't worry, after a little while this will stop and the device will measure only every x minutes.
+
+
+### My Sensor
+
+##### Measurements:
+
+- [Temperature/Humidity](http://www.madavi.de/sensor/graph.php?sensor=esp8266-2634858-dht#l_floating)
+- [Particle Measurements](http://www.madavi.de/sensor/graph.php?sensor=esp8266-2634858-sds011#l_floating)
+- [Map Location](https://maps.sensor.community/#14/50.7702/6.0205)
+- [json for API (my sensor, figure out how to use)](http://data.sensor.community/airrohr/v1/sensor/2634858/)
+- [json for API (last 5 mins of all devices)][http://api.luftdaten.info/static/v1/data.json]
+
+##### FAQ API
+
+Info on using APIs, directly copied from Luftdaten.info:
+
+> We leveren sensorgegevens als JSON-bestanden die iedere minuut worden bijgewerkt.
+> Alle sensorwaarden van de afgelopen 5 minuten: http://api.luftdaten.info/static/v1/data.json
+> Waarden van de afgelopen 5 minuten een bepaal de sensor: http://api.luftdaten.info/v1/sensor/sensorid/
+
+> Voor FHEM is er een module waarmee de gegevens van de sensoren kunnen worden ingelezen :
+
+> https://fhem.de/commandref_DE.html#LuftdatenInfo
+
+> De meetwaarden de sensor kunnen als JSON worden opgehaald via het adres http://{ip-des-sensors}/data.json of http://feinstaubsensor-{nodemcu-id}.local. Het IP adres is de IP van de sensor in het lokale netwerk heeft gekregen. Dit is niet  het IP adres 192.168.4.1 dat voor de initiële configuratie gebruikt wordt. De 2e variant zou normaal gesproken onder Linux en MacOS moeten werken. Voor Windows moet mogelijk nog extra software geïnstalleerd zijn. Zie het punt ‘Toegang tot de sensor’.
