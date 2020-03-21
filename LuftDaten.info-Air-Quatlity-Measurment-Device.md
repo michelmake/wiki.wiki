@@ -32,9 +32,9 @@ Info on using APIs, directly copied from Luftdaten.info:
 > We leveren sensorgegevens als JSON-bestanden die iedere minuut worden bijgewerkt.
 > Alle sensorwaarden van de afgelopen 5 minuten: http://api.luftdaten.info/static/v1/data.json
 > Waarden van de afgelopen 5 minuten een bepaal de sensor: http://api.luftdaten.info/v1/sensor/sensorid/
-
+>
 > Voor FHEM is er een module waarmee de gegevens van de sensoren kunnen worden ingelezen :
-
+>
 > https://fhem.de/commandref_DE.html#LuftdatenInfo
-
+>
 > De meetwaarden de sensor kunnen als JSON worden opgehaald via het adres http://{ip-des-sensors}/data.json of http://feinstaubsensor-{nodemcu-id}.local. Het IP adres is de IP van de sensor in het lokale netwerk heeft gekregen. Dit is niet  het IP adres 192.168.4.1 dat voor de initiële configuratie gebruikt wordt. De 2e variant zou normaal gesproken onder Linux en MacOS moeten werken. Voor Windows moet mogelijk nog extra software geïnstalleerd zijn. Zie het punt ‘Toegang tot de sensor’.
