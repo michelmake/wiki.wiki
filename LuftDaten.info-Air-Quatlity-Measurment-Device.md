@@ -15,3 +15,5 @@
 
 - Install the sensor in the desired location (in WiFi range), check your measurements via: [http://www.madavi.de/sensor/graph.php](http://www.madavi.de/sensor/graph.php). To see your own devices, you have to look for the device ID as mentioned above. 
 
+
+**Note:** once installed, the device will run for a few minutes continuously. Don't worry, after a little while this will stop and the device will measure only every x minutes.
