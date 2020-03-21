@@ -1,3 +1,9 @@
+### My Data
+
+![image](https://www.madavi.de/sensor/images/sensor-esp8266-2634858-dht-1-day.png)
+![image](https://www.madavi.de/sensor/images/sensor-esp8266-2634858-dht-25-day.png)
+![image](https://www.madavi.de/sensor/images/sensor-esp8266-2634858-sds011-1-day.png)
+![image](https://www.madavi.de/sensor/images/sensor-esp8266-2634858-sds011-25-day.png)
 ### Setup Procedure
 
 - For the CH341 V3 unit the MacOS driver can be downloaded here: 
