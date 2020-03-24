@@ -2,6 +2,8 @@
 
 ### Paraview
 
+To document the things I keep googling.
+
 #### Videos
 
 To convert videos nicely, just export the time series as `.png` with a nice resolution. Then convert to video using `ffmpeg` using the following command:
