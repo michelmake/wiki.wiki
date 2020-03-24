@@ -17,5 +17,6 @@ This is a simple Markdown-based Wiki page where I store and organize notes.
 - [Air Quality Device](https://github.com/michelmake/wiki/wiki/LuftDaten.info-Air-Quatlity-Measurment-Device)
 ### Misc
 
+- [Computational Mechanics](https://github.com/michelmake/wiki/wiki/Computational-Mechanics)
 - [Sustainability](https://github.com/michelmake/wiki/wiki/sustainability)
 
